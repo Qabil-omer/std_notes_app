@@ -32,7 +32,3 @@ CREATE TABLE notes (
 ## API Endpoints
 - `GET backend/get_notes.php` — returns all notes as JSON
 - `POST backend/add_note.php` — adds a note (expects JSON: `{title, content}`)
-
----
-
-You can extend this app with categories, search, or edit/delete features for a stronger project.
